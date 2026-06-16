@@ -1,0 +1,24 @@
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+# IDE/에디터 설정 파일
+*.bak
+*~
+*.swp
+.vscode/
+# 언어/프레임워크 (MQL5) 관련 제외 항목
+# 컴파일된 바이너리 및 실행 파일
+*.ex4
+*.ex5
+# 프로젝트 출력 폴더 및 결과물
+Logs/
+Tester/
+Presets/
+# 사용자 지정 필수 제외 파일
+DTS_TrendScanner.ex5
+# 빌드 산출물 및 임시 데이터
+*~temp
+build/
+# 로그 및 임시 파일
+*.log
+tmp/
